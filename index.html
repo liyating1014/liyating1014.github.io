@@ -9,9 +9,15 @@
       name="description"
       content="李雅婷的个人作品集：AI 数据平台研发、公开科研成果、FramePilot 与内容创作。"
     />
-    <title>李雅婷｜个人主页</title>
-    <script type="module" crossorigin src="./assets/index-C-w47soV.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DcdyGsEn.css">
+    <link rel="canonical" href="https://liyating1014.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://liyating1014.github.io/" />
+    <meta property="og:title" content="Yating Li｜李雅婷个人作品集" />
+    <meta property="og:description" content="机器人数据平台研发与视觉感知：科研成果、项目经历与独立开发。" />
+    <title>Yating Li｜李雅婷个人作品集</title>
+    <script type="module" crossorigin src="./assets/index-DVwcmlS1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-EckUjp.css">
   </head>
   <body data-theme="forest">
     <main id="portfolio-entry" hidden inert aria-labelledby="entry-title">
@@ -19,9 +25,10 @@
         <p class="entry-kicker" lang="en">3D Portfolio</p>
         <h1 id="entry-title" lang="en">Yating Li</h1>
         <p>李雅婷 · 机器人数据平台研发与视觉感知</p>
-        <div class="entry-actions"><a class="entry-primary" href="#island">进入小岛 <span aria-hidden="true">→</span></a><a href="#quick">文字版主页</a></div>
+        <div class="entry-actions"><a class="entry-primary" href="#island">进入小岛 <span aria-hidden="true">→</span></a><a href="#quick">文字版主页</a><button id="entry-replay" type="button" hidden>重播开场</button></div>
       </div>
       <div class="entry-scene portal-scene" aria-hidden="true"></div>
+      <button id="entry-skip" type="button" hidden>跳过开场 <span lang="en">· Skip Intro</span></button>
     </main>
     <main id="app" hidden inert>
       <div id="world" aria-label="漫游作品集三维场景"></div>
@@ -76,7 +83,7 @@
         <p class="eyebrow"><span></span> Yating Li</p>
         <h1>3D 作品展</h1>
         <p class="welcome-story">
-          点击岛上的展区或下方目录，浏览经历、项目、成果和关于我。
+          点击岛上的展区或下方目录，浏览个人档案、项目实践、学术与荣誉、作品与创作。
         </p>
         <div class="welcome-actions">
           <button id="explore" class="primary-button" type="button">进入小岛 <span aria-hidden="true">→</span></button>
@@ -192,7 +199,8 @@
       </dialog>
       <div id="fallback" hidden>
         <h2>这座小岛需要 WebGL 支持</h2>
-        <p>仍可通过下方分类阅读内容。换用支持 WebGL 的浏览器即可自由漫游。</p>
+        <p>换用支持 WebGL 的浏览器即可自由漫游。</p>
+        <a href="#quick">访问文字版主页 →</a>
       </div>
     </main>
     <dialog id="evidence-dialog" aria-label="查看完整图片">
@@ -214,6 +222,7 @@
         </header>
         <div id="quick-scroll" tabindex="0" role="region" aria-label="页面内容"><div id="quick-page" class="quick-page"></div></div>
       </div>
-    </main>
+    </main>
+    <noscript><p>此作品集需要 JavaScript。也可访问 <a href="https://github.com/liyating1014">Yating Li 的 GitHub</a>。</p></noscript>
   </body>
 </html>
